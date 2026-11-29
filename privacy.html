@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>블루다이어리 개인정보처리방침 · BlueDiary Privacy Policy</title>
+<style>
+  :root { --ink:#2b3550; --soft:#5b6680; --blue:#3f6fd8; --paper:#f7f9fd; --line:#dfe6f3; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.7 -apple-system, "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:26px; margin:0 0 4px; } h2 { font-size:19px; margin:32px 0 8px; color:var(--blue); }
+  .date { color:var(--soft); font-size:14px; } table { width:100%; border-collapse:collapse; font-size:15px; }
+  th, td { border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top; } th { background:#eef3fb; }
+  hr { border:0; border-top:2px dashed var(--line); margin:48px 0; } a { color:var(--blue); }
+  .box { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 16px; }
+</style>
+</head>
+<body>
+<main>
+<!-- 시행일: 2026-11-29 (데이빗 결정). 내용을 바꾸면 날짜도 새로 -->
+<h1>블루다이어리 개인정보처리방침</h1>
+<p class="date">시행일: 2026년 11월 29일</p>
+
+<p>블루다이어리(이하 "앱")는 사용자의 일정과 기록을 <b>사용자의 휴대폰 안에</b> 보관하는 다이어리 앱입니다.
+앱에는 광고, 분석 도구, 외부 수집 서버가 없습니다. 이 문서는 앱이 어떤 정보를 어디에 쓰는지 설명합니다.</p>
+
+<h2>1. 휴대폰 안에만 저장되는 정보</h2>
+<p>일정, 할 일, 체크리스트, 메모, 오늘의 한 줄, 기분·날씨 기록, 앱 설정, 날씨 예보 임시 저장분, 앱 동작 기록(오류 확인용, 내용 없이 동작만 최대 64KB)은
+휴대폰 안의 앱 저장 공간에만 저장되며 개발자에게 전송되지 않습니다.
+안드로이드 기본 백업 기능이 켜져 있으면, 이 정보가 <b>사용자 본인의 Google 계정 백업</b>에 포함될 수 있습니다(Google이 관리하며 개발자는 볼 수 없습니다).
+사용자가 직접 '백업 내보내기'를 하면 사용자가 고른 곳에 파일이 저장됩니다.</p>
+
+<h2>2. 앱 밖으로 보내는 정보</h2>
+<table>
+<tr><th>정보</th><th>보내는 곳</th><th>목적·조건</th></tr>
+<tr><td>대략적인 위치(날씨 지역 격자 번호로 바꾼 값)</td><td>기상청 단기예보 서비스 (공공데이터포털, apis.data.go.kr)</td>
+<td>날씨 예보를 받기 위해서만. 날씨 기능을 켜고 위치 권한을 허용했거나 지역을 골랐을 때만. 앱은 위치를 저장하지 않습니다.</td></tr>
+<tr><td>Google 캘린더 일정, Google 할 일(Tasks)</td><td>Google (googleapis.com)</td>
+<td>사용자가 'Google 연동'을 켰을 때만. 앱의 일정·할 일과 사용자 본인의 Google 캘린더·할 일을 서로 맞추기(동기화) 위해서만.</td></tr>
+</table>
+
+<h2>3. Google 사용자 데이터 사용</h2>
+<div class="box">
+<p>앱은 사용자가 허락한 경우에만 Google 캘린더(<code>https://www.googleapis.com/auth/calendar</code>)와
+Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>)에 접근합니다.</p>
+<ul>
+<li><b>읽기:</b> 사용자의 캘린더 목록, 일정, 할 일 목록과 할 일을 읽어 앱 달력에 보여 줍니다.</li>
+<li><b>쓰기:</b> 사용자가 앱에서 만들거나 고치거나 지운 일정·할 일을 사용자의 Google 캘린더·할 일에 똑같이 반영합니다.</li>
+<li>이 데이터는 휴대폰과 Google 사이에서만 오가며, 개발자의 서버나 제3자에게 전송·판매·공유되지 않고, 광고에 쓰이지 않으며, 사람이 읽지 않습니다.</li>
+<li>블루다이어리가 Google API에서 받은 정보를 사용하고 다른 앱으로 전송하는 방식은
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>의 제한적 사용(Limited Use) 요건을 포함하여 해당 정책을 준수합니다.</li>
+</ul>
+</div>
+
+<h2>4. 휴대폰 캘린더 읽기</h2>
+<p>사용자가 '휴대폰 캘린더 함께 보기'를 켜면, 휴대폰에 있는 캘린더의 일정을 <b>읽기만</b> 하여 앱 달력에 함께 보여 줍니다. 이 정보는 휴대폰 밖으로 보내지 않습니다.</p>
+
+<h2>5. 앱이 쓰는 권한</h2>
+<table>
+<tr><th>권한</th><th>쓰는 곳</th></tr>
+<tr><td>인터넷, 네트워크 상태</td><td>날씨 예보, Google 연동</td></tr>
+<tr><td>대략적인 위치</td><td>현재 위치의 날씨 (거절해도 지역을 골라 쓸 수 있음)</td></tr>
+<tr><td>알림, 정확한 알람, 전체 화면 알림, 부팅 후 실행, 진동, 화면 깨우기</td><td>일정·할 일 알림을 정한 시각에 울리기</td></tr>
+<tr><td>캘린더 읽기</td><td>휴대폰 캘린더 함께 보기</td></tr>
+<tr><td>생체 인증</td><td>앱 잠금 (지문 등은 휴대폰이 확인하며 앱은 저장하지 않음)</td></tr>
+</table>
+
+<h2>6. 보관과 삭제</h2>
+<ul>
+<li>앱을 지우면 휴대폰 안의 앱 데이터가 모두 지워집니다.</li>
+<li>Google 캘린더·할 일에 반영된 내용은 사용자의 Google 계정에 남으며, Google에서 직접 지울 수 있습니다.</li>
+<li>Google 연동 허락은 앱 설정에서 연동을 끄거나, <a href="https://myaccount.google.com/permissions">Google 계정 › 서드파티 연결</a>에서 언제든 취소할 수 있습니다.</li>
+</ul>
+
+<h2>7. 어린이</h2>
+<p>앱은 어린이를 대상으로 하지 않으며, 어린이의 정보를 따로 모으지 않습니다.</p>
+
+<h2>8. 바뀔 때</h2>
+<p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알립니다.</p>
+
+<h2>9. 문의</h2>
+<p>개발자: 김명철 · 이메일: <a href="mailto:kmc33eyes@gmail.com">kmc33eyes@gmail.com</a></p>
+
+<hr>
+
+<h1>BlueDiary Privacy Policy</h1>
+<p class="date">Effective date: November 29, 2026</p>
+
+<p>BlueDiary ("the app") is a diary app that keeps your schedule and notes <b>on your phone</b>.
+The app contains no ads, no analytics and no developer server. This policy explains what information the app uses and where.</p>
+
+<h2>1. Information stored only on your device</h2>
+<p>Events, tasks, checklists, notes, daily lines, mood/weather records, settings, cached weather forecasts and an app activity log
+(for troubleshooting, actions only, no content, max 64 KB) are stored only in the app's storage on your phone and are never sent to the developer.
+If Android backup is enabled, this data may be included in <b>your own Google account backup</b> (managed by Google; the developer cannot see it).
+If you export a backup, the file is saved where you choose.</p>
+
+<h2>2. Information sent outside the app</h2>
+<table>
+<tr><th>Information</th><th>Recipient</th><th>Purpose / when</th></tr>
+<tr><td>Approximate location (converted to a weather grid cell)</td><td>Korea Meteorological Administration forecast service (apis.data.go.kr)</td>
+<td>Only to get weather forecasts, only when weather is on and location permission is granted or a region is chosen. The app does not store your location.</td></tr>
+<tr><td>Google Calendar events and Google Tasks</td><td>Google (googleapis.com)</td>
+<td>Only when you turn on Google sync, only to keep the app and your own Google Calendar/Tasks in sync.</td></tr>
+</table>
+
+<h2>3. Use of Google user data</h2>
+<div class="box">
+<p>With your permission, the app accesses Google Calendar (<code>https://www.googleapis.com/auth/calendar</code>)
+and Google Tasks (<code>https://www.googleapis.com/auth/tasks</code>).</p>
+<ul>
+<li><b>Read:</b> your calendar list, events, task lists and tasks, to show them in the app's calendar.</li>
+<li><b>Write:</b> events and tasks you create, edit or delete in the app are applied to your Google Calendar and Tasks.</li>
+<li>This data travels only between your phone and Google. It is not sent to any developer server or third party, not sold or shared, not used for advertising, and not read by humans.</li>
+<li>BlueDiary's use and transfer to any other app of information received from Google APIs will adhere to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+</ul>
+</div>
+
+<h2>4. Reading the device calendar</h2>
+<p>If you turn on "show phone calendars", the app <b>reads</b> events from calendars on your phone to show them together. This data never leaves your phone.</p>
+
+<h2>5. Permissions</h2>
+<table>
+<tr><th>Permission</th><th>Used for</th></tr>
+<tr><td>Internet, network state</td><td>Weather forecasts, Google sync</td></tr>
+<tr><td>Approximate location</td><td>Weather for your current area (you can pick a region instead)</td></tr>
+<tr><td>Notifications, exact alarms, full-screen intent, run at startup, vibrate, wake lock</td><td>Ringing event/task reminders at the set time</td></tr>
+<tr><td>Read calendar</td><td>Show phone calendars</td></tr>
+<tr><td>Biometric</td><td>App lock (your phone verifies it; the app stores nothing)</td></tr>
+</table>
+
+<h2>6. Retention and deletion</h2>
+<ul>
+<li>Uninstalling the app deletes all app data on your phone.</li>
+<li>Items synced to Google Calendar/Tasks remain in your Google account and can be deleted there.</li>
+<li>You can revoke Google access any time by turning off sync in the app or at <a href="https://myaccount.google.com/permissions">Google Account › Third-party connections</a>.</li>
+</ul>
+
+<h2>7. Children</h2>
+<p>The app is not directed to children and does not knowingly collect children's information.</p>
+
+<h2>8. Changes</h2>
+<p>Changes to this policy will be posted on this page with a new effective date.</p>
+
+<h2>9. Contact</h2>
+<p>Developer: 김명철 · Email: <a href="mailto:kmc33eyes@gmail.com">kmc33eyes@gmail.com</a></p>
+</main>
+</body>
+</html>
