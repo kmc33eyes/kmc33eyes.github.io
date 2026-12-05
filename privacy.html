@@ -17,9 +17,9 @@
 </head>
 <body>
 <main>
-<!-- 시행일: 2026-11-29 (데이빗 결정). 내용을 바꾸면 날짜도 새로 -->
+<!-- 시행일: 2026-11-29 (데이빗 결정), 2026-12-05 구글 드라이브 백업 추가로 고침. 내용을 바꾸면 날짜도 새로 -->
 <h1>블루다이어리 개인정보처리방침</h1>
-<p class="date">시행일: 2026년 11월 29일</p>
+<p class="date">시행일: 2026년 12월 5일 (처음 2026년 11월 29일)</p>
 
 <p>블루다이어리(이하 "앱")는 사용자의 일정과 기록을 <b>사용자의 휴대폰 안에</b> 보관하는 다이어리 앱입니다.
 앱에는 광고, 분석 도구, 외부 수집 서버가 없습니다. 이 문서는 앱이 어떤 정보를 어디에 쓰는지 설명합니다.</p>
@@ -37,13 +37,17 @@
 <td>날씨 예보를 받기 위해서만. 날씨 기능을 켜고 위치 권한을 허용했거나 지역을 골랐을 때만. 앱은 위치를 저장하지 않습니다.</td></tr>
 <tr><td>Google 캘린더 일정, Google 할 일(Tasks)</td><td>Google (googleapis.com)</td>
 <td>사용자가 'Google 연동'을 켰을 때만. 앱의 일정·할 일과 사용자 본인의 Google 캘린더·할 일을 서로 맞추기(동기화) 위해서만.</td></tr>
+<tr><td>앱 전체 백업 파일(일정·할 일·다이어리 기록·설정, Google 계정 정보 제외)</td><td>Google 드라이브 (googleapis.com)</td>
+<td>사용자가 '구글 드라이브 백업'을 연결했을 때만. 사용자 본인의 Google 드라이브 'BlueDiary 백업' 폴더에 백업 파일을 저장하고, 사용자가 고른 백업으로 되돌리기 위해서만.</td></tr>
 </table>
 
 <h2>3. Google 사용자 데이터 사용</h2>
 <div class="box">
 <p>앱은 사용자가 허락한 경우에만 Google 캘린더(<code>https://www.googleapis.com/auth/calendar</code>)와
-Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>)에 접근합니다.</p>
+Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>), Google 드라이브의 앱이 만든 파일(<code>https://www.googleapis.com/auth/drive.file</code>)에 접근합니다.
+드라이브 권한은 캘린더 연동과 따로 요청합니다.</p>
 <ul>
+<li><b>드라이브:</b> 앱이 만든 'BlueDiary 백업' 폴더와 그 안의 백업 파일만 만들고, 목록을 보고, 내려받고, 오래된 백업(최근 10개를 넘는 것)을 지웁니다. 사용자의 다른 드라이브 파일은 볼 수 없습니다.</li>
 <li><b>읽기:</b> 사용자의 캘린더 목록, 일정, 할 일 목록과 할 일을 읽어 앱 달력에 보여 줍니다.</li>
 <li><b>쓰기:</b> 사용자가 앱에서 만들거나 고치거나 지운 일정·할 일을 사용자의 Google 캘린더·할 일에 똑같이 반영합니다.</li>
 <li>이 데이터는 휴대폰과 Google 사이에서만 오가며, 개발자의 서버나 제3자에게 전송·판매·공유되지 않고, 광고에 쓰이지 않으며, 사람이 읽지 않습니다.</li>
@@ -102,13 +106,17 @@ If you export a backup, the file is saved where you choose.</p>
 <td>Only to get weather forecasts, only when weather is on and location permission is granted or a region is chosen. The app does not store your location.</td></tr>
 <tr><td>Google Calendar events and Google Tasks</td><td>Google (googleapis.com)</td>
 <td>Only when you turn on Google sync, only to keep the app and your own Google Calendar/Tasks in sync.</td></tr>
+<tr><td>Full app backup file (events, tasks, diary entries, settings; no Google account data)</td><td>Google Drive (googleapis.com)</td>
+<td>Only when you connect Google Drive backup, only to save backup files to the "BlueDiary 백업" folder in your own Google Drive and restore a backup you choose.</td></tr>
 </table>
 
 <h2>3. Use of Google user data</h2>
 <div class="box">
-<p>With your permission, the app accesses Google Calendar (<code>https://www.googleapis.com/auth/calendar</code>)
-and Google Tasks (<code>https://www.googleapis.com/auth/tasks</code>).</p>
+<p>With your permission, the app accesses Google Calendar (<code>https://www.googleapis.com/auth/calendar</code>),
+Google Tasks (<code>https://www.googleapis.com/auth/tasks</code>) and files the app creates in Google Drive (<code>https://www.googleapis.com/auth/drive.file</code>).
+Drive access is requested separately from calendar sync.</p>
 <ul>
+<li><b>Drive:</b> the app only creates the "BlueDiary 백업" folder and backup files in it, lists and downloads them, and deletes old backups (beyond the latest 10). It cannot see your other Drive files.</li>
 <li><b>Read:</b> your calendar list, events, task lists and tasks, to show them in the app's calendar.</li>
 <li><b>Write:</b> events and tasks you create, edit or delete in the app are applied to your Google Calendar and Tasks.</li>
 <li>This data travels only between your phone and Google. It is not sent to any developer server or third party, not sold or shared, not used for advertising, and not read by humans.</li>
