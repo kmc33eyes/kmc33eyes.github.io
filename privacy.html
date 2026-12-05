@@ -25,7 +25,7 @@
 앱에는 광고, 분석 도구, 외부 수집 서버가 없습니다. 이 문서는 앱이 어떤 정보를 어디에 쓰는지 설명합니다.</p>
 
 <h2>1. 휴대폰 안에만 저장되는 정보</h2>
-<p>일정, 할 일, 체크리스트, 메모, 오늘의 한 줄, 기분·날씨 기록, 앱 설정, 날씨 예보 임시 저장분, 앱 동작 기록(오류 확인용, 내용 없이 동작만 최대 64KB)은
+<p>일정, 할 일, 체크리스트, 메모, 오늘의 한 줄, 기분·날씨 기록, 앱 설정, 배경으로 고른 사진(앱 안의 복사본), 날씨 예보 임시 저장분, 앱 동작 기록(오류 확인용, 내용 없이 동작만 최대 64KB)은
 휴대폰 안의 앱 저장 공간에만 저장되며 개발자에게 전송되지 않습니다.
 안드로이드 기본 백업 기능이 켜져 있으면, 이 정보가 <b>사용자 본인의 Google 계정 백업</b>에 포함될 수 있습니다(Google이 관리하며 개발자는 볼 수 없습니다).
 사용자가 직접 '백업 내보내기'를 하면 사용자가 고른 곳에 파일이 저장됩니다.</p>
@@ -37,7 +37,7 @@
 <td>날씨 예보를 받기 위해서만. 날씨 기능을 켜고 위치 권한을 허용했거나 지역을 골랐을 때만. 앱은 위치를 저장하지 않습니다.</td></tr>
 <tr><td>Google 캘린더 일정, Google 할 일(Tasks)</td><td>Google (googleapis.com)</td>
 <td>사용자가 'Google 연동'을 켰을 때만. 앱의 일정·할 일과 사용자 본인의 Google 캘린더·할 일을 서로 맞추기(동기화) 위해서만.</td></tr>
-<tr><td>앱 전체 백업 파일(일정·할 일·다이어리 기록·설정, Google 계정 정보 제외)</td><td>Google 드라이브 (googleapis.com)</td>
+<tr><td>앱 전체 백업 파일(일정·할 일·다이어리 기록·설정·배경으로 고른 사진, Google 계정 정보 제외)</td><td>Google 드라이브 (googleapis.com)</td>
 <td>사용자가 '구글 드라이브 백업'을 연결했을 때만. 사용자 본인의 Google 드라이브 'BlueDiary 백업' 폴더에 백업 파일을 저장하고, 사용자가 고른 백업으로 되돌리기 위해서만.</td></tr>
 </table>
 
@@ -94,7 +94,7 @@ Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>), Google 드�
 The app contains no ads, no analytics and no developer server. This policy explains what information the app uses and where.</p>
 
 <h2>1. Information stored only on your device</h2>
-<p>Events, tasks, checklists, notes, daily lines, mood/weather records, settings, cached weather forecasts and an app activity log
+<p>Events, tasks, checklists, notes, daily lines, mood/weather records, settings, the background photo you chose (a copy inside the app), cached weather forecasts and an app activity log
 (for troubleshooting, actions only, no content, max 64 KB) are stored only in the app's storage on your phone and are never sent to the developer.
 If Android backup is enabled, this data may be included in <b>your own Google account backup</b> (managed by Google; the developer cannot see it).
 If you export a backup, the file is saved where you choose.</p>
@@ -106,7 +106,7 @@ If you export a backup, the file is saved where you choose.</p>
 <td>Only to get weather forecasts, only when weather is on and location permission is granted or a region is chosen. The app does not store your location.</td></tr>
 <tr><td>Google Calendar events and Google Tasks</td><td>Google (googleapis.com)</td>
 <td>Only when you turn on Google sync, only to keep the app and your own Google Calendar/Tasks in sync.</td></tr>
-<tr><td>Full app backup file (events, tasks, diary entries, settings; no Google account data)</td><td>Google Drive (googleapis.com)</td>
+<tr><td>Full app backup file (events, tasks, diary entries, settings, the background photo you chose; no Google account data)</td><td>Google Drive (googleapis.com)</td>
 <td>Only when you connect Google Drive backup, only to save backup files to the "BlueDiary 백업" folder in your own Google Drive and restore a backup you choose.</td></tr>
 </table>
 
