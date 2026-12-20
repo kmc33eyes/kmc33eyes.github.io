@@ -17,9 +17,9 @@
 </head>
 <body>
 <main>
-<!-- 시행일: 2026-11-29 (데이빗 결정), 2026-12-05 구글 드라이브 백업 추가로 고침, 2026-12-07 책갈피 파일·폴더 이름 추가로 고침, 2026-12-09 구글 인증 보강(저장·보안, 보관·삭제 요청, 공유 예외). 내용을 바꾸면 날짜도 새로 -->
+<!-- 시행일: 2026-11-29 (데이빗 결정), 2026-12-05 구글 드라이브 백업 추가로 고침, 2026-12-07 책갈피 파일·폴더 이름 추가로 고침, 2026-12-09 구글 인증 보강(저장·보안, 보관·삭제 요청, 공유 예외), 2026-12-20 캘린더 권한 좁힘(calendar → calendar.events·calendarlist.readonly·app.created). 내용을 바꾸면 날짜도 새로 -->
 <h1>블루다이어리 개인정보처리방침</h1>
-<p class="date">시행일: 2026년 12월 9일 (처음 2026년 11월 29일)</p>
+<p class="date">시행일: 2026년 12월 20일 (처음 2026년 11월 29일)</p>
 
 <p>블루다이어리(이하 "앱")는 사용자의 일정과 기록을 <b>사용자의 휴대폰 안에</b> 보관하는 다이어리 앱입니다.
 앱에는 광고, 분석 도구, 외부 수집 서버가 없습니다. 이 문서는 앱이 어떤 정보를 어디에 쓰는지 설명합니다.</p>
@@ -43,13 +43,13 @@
 
 <h2>3. Google 사용자 데이터 사용</h2>
 <div class="box">
-<p>앱은 사용자가 허락한 경우에만 Google 캘린더(<code>https://www.googleapis.com/auth/calendar</code>)와
+<p>앱은 사용자가 허락한 경우에만 Google 캘린더의 일정(<code>https://www.googleapis.com/auth/calendar.events</code>)·캘린더 목록 보기(<code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code>)·앱이 만든 캘린더(<code>https://www.googleapis.com/auth/calendar.app.created</code>)와
 Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>), Google 드라이브의 앱이 만든 파일(<code>https://www.googleapis.com/auth/drive.file</code>)에 접근합니다.
 드라이브 권한은 캘린더 연동과 따로 요청합니다.</p>
 <ul>
 <li><b>드라이브:</b> 앱이 만든 백업·책갈피 폴더와 그 안의 파일만 만들고, 목록을 보고, 내려받고, 오래된 백업(최근 10개를 넘는 것)을 지웁니다. 사용자의 다른 드라이브 파일은 볼 수 없습니다.</li>
 <li><b>읽기:</b> 사용자의 캘린더 목록, 일정, 할 일 목록과 할 일을 읽어 앱 달력에 보여 줍니다.</li>
-<li><b>쓰기:</b> 사용자가 앱에서 만들거나 고치거나 지운 일정·할 일을 사용자의 Google 캘린더·할 일에 똑같이 반영합니다.</li>
+<li><b>쓰기:</b> 사용자가 앱에서 만들거나 고치거나 지운 일정·할 일을 사용자의 Google 캘린더·할 일에 똑같이 반영합니다. 사용자가 일정 그룹 창에서 '구글 캘린더도 만들기'를 고른 경우에만 새 캘린더를 하나 만듭니다. 캘린더의 설정·공유는 바꾸지 않습니다.</li>
 <li>이 데이터는 휴대폰과 Google 사이에서만 오가며, 개발자의 서버나 제3자에게 전송·판매·공유되지 않고, 광고에 쓰이지 않으며, 사람이 읽지 않습니다.</li>
 <li><b>저장·보안:</b> 앱은 Google 계정 비밀번호를 받지 않습니다. 접근 허락(토큰)은 Google Play 서비스의 Google 로그인 도구가 관리하고, 앱은 필요할 때 받아 Google 서버와 암호화 통신(HTTPS)에만 씁니다. 읽어 온 캘린더·할 일 내용은 휴대폰의 앱 전용 저장 공간(다른 앱이 읽을 수 없는 곳)에만 저장됩니다.</li>
 <li><b>공유 예외:</b> 개발자는 서버가 없어 사용자의 Google 데이터를 갖고 있지 않으며, 이 데이터를 제3자에게 제공하지 않습니다.</li>
@@ -94,7 +94,7 @@ Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>), Google 드�
 <hr>
 
 <h1>BlueDiary Privacy Policy</h1>
-<p class="date">Effective date: December 9, 2026 (first published November 29, 2026)</p>
+<p class="date">Effective date: December 20, 2026 (first published November 29, 2026)</p>
 
 <p>BlueDiary ("the app") is a diary app that keeps your schedule and notes <b>on your phone</b>.
 The app contains no ads, no analytics and no developer server. This policy explains what information the app uses and where.</p>
@@ -118,13 +118,13 @@ If you export a backup or choose a device folder, backup files and bookmark file
 
 <h2>3. Use of Google user data</h2>
 <div class="box">
-<p>With your permission, the app accesses Google Calendar (<code>https://www.googleapis.com/auth/calendar</code>),
+<p>With your permission, the app accesses Google Calendar events (<code>https://www.googleapis.com/auth/calendar.events</code>), your calendar list (read-only, <code>https://www.googleapis.com/auth/calendar.calendarlist.readonly</code>), calendars the app creates (<code>https://www.googleapis.com/auth/calendar.app.created</code>),
 Google Tasks (<code>https://www.googleapis.com/auth/tasks</code>) and files the app creates in Google Drive (<code>https://www.googleapis.com/auth/drive.file</code>).
 Drive access is requested separately from calendar sync.</p>
 <ul>
 <li><b>Drive:</b> the app only creates its backup and bookmark folders and the files in them, lists and downloads them, and deletes old backups (beyond the latest 10). It cannot see your other Drive files.</li>
 <li><b>Read:</b> your calendar list, events, task lists and tasks, to show them in the app's calendar.</li>
-<li><b>Write:</b> events and tasks you create, edit or delete in the app are applied to your Google Calendar and Tasks.</li>
+<li><b>Write:</b> events and tasks you create, edit or delete in the app are applied to your Google Calendar and Tasks. The app creates a new calendar only when you choose "also create a Google calendar" for an event group. It never changes calendar settings or sharing.</li>
 <li>This data travels only between your phone and Google. It is not sent to any developer server or third party, not sold or shared, not used for advertising, and not read by humans.</li>
 <li><b>Storage and security:</b> The app never receives your Google account password. Access tokens are handled by Google's sign-in component in Google Play services; the app receives them when needed and uses them only for encrypted (HTTPS) requests to Google. Calendar and task data read from Google is stored only in the app's private storage on your phone (not readable by other apps).</li>
 <li><b>No sharing:</b> The developer runs no server and holds none of your Google data, and does not provide it to any third party.</li>
