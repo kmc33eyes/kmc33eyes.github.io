@@ -17,18 +17,18 @@
 </head>
 <body>
 <main>
-<!-- 시행일: 2026-11-29 (데이빗 결정), 2026-12-05 구글 드라이브 백업 추가로 고침, 2026-12-07 책갈피 파일·폴더 이름 추가로 고침, 2026-12-09 구글 인증 보강(저장·보안, 보관·삭제 요청, 공유 예외), 2026-12-20 캘린더 권한 좁힘(calendar → calendar.events·calendarlist.readonly·app.created). 내용을 바꾸면 날짜도 새로 -->
+<!-- 시행일: 2026-11-29 (데이빗 결정), 2026-12-05 구글 드라이브 백업 추가로 고침, 2026-12-07 책갈피 파일·폴더 이름 추가로 고침, 2026-12-09 구글 인증 보강(저장·보안, 보관·삭제 요청, 공유 예외), 2026-12-20 캘린더 권한 좁힘(calendar → calendar.events·calendarlist.readonly·app.created), 2026-12-25 긴 일기·일기/메모 사진·백업 폴더 하나로 추가. 내용을 바꾸면 날짜도 새로 -->
 <h1>블루다이어리 개인정보처리방침</h1>
-<p class="date">시행일: 2026년 12월 20일 (처음 2026년 11월 29일)</p>
+<p class="date">시행일: 2026년 12월 25일 (처음 2026년 11월 29일)</p>
 
 <p>블루다이어리(이하 "앱")는 사용자의 일정과 기록을 <b>사용자의 휴대폰 안에</b> 보관하는 다이어리 앱입니다.
 앱에는 광고, 분석 도구, 외부 수집 서버가 없습니다. 이 문서는 앱이 어떤 정보를 어디에 쓰는지 설명합니다.</p>
 
 <h2>1. 휴대폰 안에만 저장되는 정보</h2>
-<p>일정, 할 일, 체크리스트, 메모, 오늘의 한 줄, 기분·날씨 기록, 앱 설정, 배경으로 고른 사진(앱 안의 복사본), 날씨 예보 임시 저장분, 앱 동작 기록(오류 확인용, 내용 없이 동작만 최대 64KB)은
+<p>일정, 할 일, 체크리스트, 메모, 오늘의 한 줄, 기분·날씨 기록, 긴 일기, 앱 설정, 배경으로 고르거나 일기·메모에 붙인 사진(사진 고르기 창에서 사용자가 고른 것만, 줄여서 앱 안에 복사한 것 — 앱은 갤러리 전체를 볼 수 없음), 날씨 예보 임시 저장분, 앱 동작 기록(오류 확인용, 내용 없이 동작만 최대 64KB)은
 휴대폰 안의 앱 저장 공간에만 저장되며 개발자에게 전송되지 않습니다.
-안드로이드 기본 백업 기능이 켜져 있으면, 이 정보가 <b>사용자 본인의 Google 계정 백업</b>에 포함될 수 있습니다(Google이 관리하며 개발자는 볼 수 없습니다).
-사용자가 직접 '백업 내보내기'를 하거나 기기 폴더를 고르면, 백업 파일과 책갈피 파일(.txt·.json)이 사용자가 고른 곳에 저장됩니다.</p>
+안드로이드 기본 백업 기능이 켜져 있으면, 이 정보(일기·메모에 붙인 사진 제외)가 <b>사용자 본인의 Google 계정 백업</b>에 포함될 수 있습니다(Google이 관리하며 개발자는 볼 수 없습니다).
+사용자가 직접 '백업 내보내기'를 하거나 기기 폴더를 고르면, 백업 파일과 책갈피 파일(.txt·.json), 일기·메모에 붙인 사진이 사용자가 고른 곳에 저장됩니다.</p>
 
 <h2>2. 앱 밖으로 보내는 정보</h2>
 <table>
@@ -37,8 +37,8 @@
 <td>날씨 예보를 받기 위해서만. 날씨 기능을 켜고 위치 권한을 허용했거나 지역을 골랐을 때만. 앱은 위치를 저장하지 않습니다.</td></tr>
 <tr><td>Google 캘린더 일정, Google 할 일(Tasks)</td><td>Google (googleapis.com)</td>
 <td>사용자가 'Google 연동'을 켰을 때만. 앱의 일정·할 일과 사용자 본인의 Google 캘린더·할 일을 서로 맞추기(동기화) 위해서만.</td></tr>
-<tr><td>앱 전체 백업 파일(일정·할 일·다이어리 기록·설정·배경으로 고른 사진, Google 계정 정보 제외), 책갈피 파일(책갈피로 꽂은 일정·할 일·오늘의 한 줄)</td><td>Google 드라이브 (googleapis.com)</td>
-<td>사용자가 '구글 드라이브'를 연결했을 때만. 사용자 본인의 Google 드라이브에 앱이 만든 폴더(기본 이름 'BlueDiary 백업'·'BlueDiary 책갈피', 사용자가 이름을 바꿀 수 있음)에 파일을 저장하고, 사용자가 고른 백업·책갈피로 되돌리기 위해서만.</td></tr>
+<tr><td>앱 전체 백업 파일(일정·할 일·다이어리 기록·설정·배경으로 고른 사진, Google 계정 정보 제외), 책갈피 파일(책갈피로 꽂은 일정·할 일·일기), 일기·메모에 붙인 사진</td><td>Google 드라이브 (googleapis.com)</td>
+<td>사용자가 '구글 드라이브'를 연결했을 때만. 사용자 본인의 Google 드라이브에 앱이 만든 폴더('BlueDiary 백업', 그 안에 '책갈피'·'사진' 폴더)에 파일을 저장하고, 사용자가 고른 백업·책갈피로 되돌리기 위해서만.</td></tr>
 </table>
 
 <h2>3. Google 사용자 데이터 사용</h2>
@@ -47,7 +47,7 @@
 Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>), Google 드라이브의 앱이 만든 파일(<code>https://www.googleapis.com/auth/drive.file</code>)에 접근합니다.
 드라이브 권한은 캘린더 연동과 따로 요청합니다.</p>
 <ul>
-<li><b>드라이브:</b> 앱이 만든 백업·책갈피 폴더와 그 안의 파일만 만들고, 목록을 보고, 내려받고, 오래된 백업(최근 10개를 넘는 것)을 지웁니다. 사용자의 다른 드라이브 파일은 볼 수 없습니다.</li>
+<li><b>드라이브:</b> 앱이 만든 백업 폴더(그 안의 책갈피·사진 폴더 포함)와 그 안의 파일만 만들고, 목록을 보고, 내려받고, 오래된 백업(최근 10개를 넘는 것)을 지웁니다. 사용자의 다른 드라이브 파일은 볼 수 없습니다.</li>
 <li><b>읽기:</b> 사용자의 캘린더 목록, 일정, 할 일 목록과 할 일을 읽어 앱 달력에 보여 줍니다.</li>
 <li><b>쓰기:</b> 사용자가 앱에서 만들거나 고치거나 지운 일정·할 일을 사용자의 Google 캘린더·할 일에 똑같이 반영합니다. 사용자가 일정 그룹 창에서 '구글 캘린더도 만들기'를 고른 경우에만 새 캘린더를 하나 만듭니다. 캘린더의 설정·공유는 바꾸지 않습니다.</li>
 <li>이 데이터는 휴대폰과 Google 사이에서만 오가며, 개발자의 서버나 제3자에게 전송·판매·공유되지 않고, 광고에 쓰이지 않으며, 사람이 읽지 않습니다.</li>
@@ -78,7 +78,7 @@ Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>), Google 드�
 <li>Google 연동 허락은 앱 설정에서 연동을 끄거나, <a href="https://myaccount.google.com/permissions">Google 계정 › 서드파티 연결</a>에서 언제든 취소할 수 있습니다.</li>
 <li>개발자는 서버가 없어 사용자의 데이터를 따로 보관하지 않으므로 별도의 보관 기간이 없습니다. 휴대폰 안의 데이터는 사용자가 지울 때까지 남습니다.</li>
 <li>Google 연동을 끄거나 허락을 취소하면 앱은 더 이상 사용자의 Google 캘린더·할 일에 접근하지 않습니다.</li>
-<li>구글 드라이브에 만든 백업·책갈피 파일은 사용자의 드라이브에 남으며(최근 10개 보관), 드라이브에서 직접 지울 수 있습니다.</li>
+<li>구글 드라이브에 만든 백업·책갈피 파일(최근 10개 보관)과 일기·메모 사진(앱이 지우지 않음)은 사용자의 드라이브에 남으며, 드라이브에서 직접 지울 수 있습니다.</li>
 <li>삭제나 문의가 필요하면 아래 이메일로 연락해 주세요.</li>
 </ul>
 
@@ -94,16 +94,16 @@ Google 할 일(<code>https://www.googleapis.com/auth/tasks</code>), Google 드�
 <hr>
 
 <h1>BlueDiary Privacy Policy</h1>
-<p class="date">Effective date: December 20, 2026 (first published November 29, 2026)</p>
+<p class="date">Effective date: December 25, 2026 (first published November 29, 2026)</p>
 
 <p>BlueDiary ("the app") is a diary app that keeps your schedule and notes <b>on your phone</b>.
 The app contains no ads, no analytics and no developer server. This policy explains what information the app uses and where.</p>
 
 <h2>1. Information stored only on your device</h2>
-<p>Events, tasks, checklists, notes, daily lines, mood/weather records, settings, the background photo you chose (a copy inside the app), cached weather forecasts and an app activity log
+<p>Events, tasks, checklists, notes, daily lines, mood/weather records, longer diary entries, settings, photos you choose as a background or attach to diary entries and notes (only the ones you pick in the photo picker, resized and copied into the app — the app cannot see your whole gallery), cached weather forecasts and an app activity log
 (for troubleshooting, actions only, no content, max 64 KB) are stored only in the app's storage on your phone and are never sent to the developer.
-If Android backup is enabled, this data may be included in <b>your own Google account backup</b> (managed by Google; the developer cannot see it).
-If you export a backup or choose a device folder, backup files and bookmark files (.txt, .json) are saved where you choose.</p>
+If Android backup is enabled, this data (except photos attached to diary entries and notes) may be included in <b>your own Google account backup</b> (managed by Google; the developer cannot see it).
+If you export a backup or choose a device folder, backup files, bookmark files (.txt, .json) and photos attached to diary entries and notes are saved where you choose.</p>
 
 <h2>2. Information sent outside the app</h2>
 <table>
@@ -112,8 +112,8 @@ If you export a backup or choose a device folder, backup files and bookmark file
 <td>Only to get weather forecasts, only when weather is on and location permission is granted or a region is chosen. The app does not store your location.</td></tr>
 <tr><td>Google Calendar events and Google Tasks</td><td>Google (googleapis.com)</td>
 <td>Only when you turn on Google sync, only to keep the app and your own Google Calendar/Tasks in sync.</td></tr>
-<tr><td>Full app backup file (events, tasks, diary entries, settings, the background photo you chose; no Google account data) and bookmark files (bookmarked events, tasks and daily lines)</td><td>Google Drive (googleapis.com)</td>
-<td>Only when you connect Google Drive, only to save files to folders the app creates in your own Google Drive (default names "BlueDiary 백업" and "BlueDiary 책갈피"; you can rename them) and restore a backup or bookmarks you choose.</td></tr>
+<tr><td>Full app backup file (events, tasks, diary entries, settings, the background photo you chose; no Google account data) and bookmark files (bookmarked events, tasks and diary entries), and photos attached to diary entries and notes</td><td>Google Drive (googleapis.com)</td>
+<td>Only when you connect Google Drive, only to save files to folders the app creates in your own Google Drive ("BlueDiary 백업", with subfolders for bookmarks and photos) and restore a backup or bookmarks you choose.</td></tr>
 </table>
 
 <h2>3. Use of Google user data</h2>
@@ -122,7 +122,7 @@ If you export a backup or choose a device folder, backup files and bookmark file
 Google Tasks (<code>https://www.googleapis.com/auth/tasks</code>) and files the app creates in Google Drive (<code>https://www.googleapis.com/auth/drive.file</code>).
 Drive access is requested separately from calendar sync.</p>
 <ul>
-<li><b>Drive:</b> the app only creates its backup and bookmark folders and the files in them, lists and downloads them, and deletes old backups (beyond the latest 10). It cannot see your other Drive files.</li>
+<li><b>Drive:</b> the app only creates its backup folder (with bookmark and photo subfolders) and the files in it, lists and downloads them, and deletes old backup files (beyond the latest 10). It cannot see your other Drive files.</li>
 <li><b>Read:</b> your calendar list, events, task lists and tasks, to show them in the app's calendar.</li>
 <li><b>Write:</b> events and tasks you create, edit or delete in the app are applied to your Google Calendar and Tasks. The app creates a new calendar only when you choose "also create a Google calendar" for an event group. It never changes calendar settings or sharing.</li>
 <li>This data travels only between your phone and Google. It is not sent to any developer server or third party, not sold or shared, not used for advertising, and not read by humans.</li>
@@ -153,7 +153,7 @@ Drive access is requested separately from calendar sync.</p>
 <li>You can revoke Google access any time by turning off sync in the app or at <a href="https://myaccount.google.com/permissions">Google Account › Third-party connections</a>.</li>
 <li>The developer runs no server and does not store your data, so there is no separate retention period. Data on your phone stays until you delete it.</li>
 <li>If you turn off sync or revoke access, the app no longer accesses your Google Calendar or Tasks.</li>
-<li>Backup and bookmark files created in Google Drive stay in your own Drive (the latest 10 are kept) and you can delete them there.</li>
+<li>Backup and bookmark files (the latest 10 are kept) and diary/note photos (never deleted by the app) created in Google Drive stay in your own Drive, and you can delete them there.</li>
 <li>For deletion requests or questions, contact the email below.</li>
 </ul>
 
